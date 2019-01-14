@@ -1,2 +1,7 @@
 The final prototype includes a full remake of the pay station with a modern yet intuitive and useable design. 
 
+This product was designed based on the needs of the current users. Relating back to the personas, the 50+ user would be able to maneuver the simplistic design and process even while somewhat technologically challenged. Even though an infrequent city visitor, this user would not struggle with paying at the pay station even through the hustle and bustle of a big city. There would be no frustration with having to remember a space number or where the ticket and receipt went. This prototype helps the user to complete their goals and ease their frustration with new technology or big cities. 
+
+The secondary persona benefit from this improved prototype because the simplicity of the interface allows the user to complete their goal of paying for time quickly and with ease. Generally technology savvy, this user won't struggle with needing to remember their ticket or space number and can focus on getting where they need to go. The user's goals are completed and saves not only time but frustration of having to take the extra steps and pay for a parking spot. 
+
+![](https://github.com/MichelePiot/ParkingMeter_Interface/blob/master/FInal%20Prototype.png)
