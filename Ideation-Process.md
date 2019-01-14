@@ -6,6 +6,12 @@ Pain Points:
 
 ![](https://github.com/MichelePiot/ParkingMeter_Interface/blob/master/PainPoints.png)
 
+Based off of the observations and pain points, it was concluded that the major problems/focus are as follows:
+* Space number is difficult to remember
+* Pay station process takes too long
+* Major lack of feedback with pay station screen and keyboard
+* Complete user journey by informing use of receipt 
+
 After developing which points are the most important (major pain points) the ideation process began with simplistic sketches and interface designs. 
 
 Ideation Process Sketches
