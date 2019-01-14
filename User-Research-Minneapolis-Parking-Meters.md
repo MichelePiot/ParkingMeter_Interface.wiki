@@ -3,3 +3,6 @@ The first step within this design process was to identify users' pain points for
 The pain points were valued based on major, minor, and pleasure. 
 They were documented as follows:
 
+![](https://github.com/MichelePiot/ParkingMeter_Interface/blob/master/PainPoints.png)
+
+The major pain points were the key factors for the initial redesign. 
