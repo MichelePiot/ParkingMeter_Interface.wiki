@@ -4,23 +4,24 @@ A storyboarding exercise was conducted to articulate current personal observatio
 
 Storyboard:
  
+![](https://github.com/MichelePiot/ParkingMeter_Interface/blob/master/Storyboard.pdf)
 
 Direct and indirect observations took place to begin user research, including a "fly on the wall" exercise where users were observed from afar and reactions, specific characteristics, and behaviors were noted. 
 
 Fly on the wall exercise:
 
+![](https://github.com/MichelePiot/ParkingMeter_Interface/blob/master/Fly%20on%20the%20Wall%20Observations.pdf)
 
 Personas were then created based off of observations and an understanding of users' involvement and insight. By observing the users insights, frustrations, goals, and psychological traits were collected. 
 
 Created were fictitious personas developed from realistic and detailed users, these personas were created with some fictitious information to provoke empathy yet contained vivid and specific understandings of their characteristics and behaviors. 
 
-Personas:
+Main Persona:
 
+![](https://github.com/MichelePiot/ParkingMeter_Interface/blob/master/Main%20Persona.png)
 
+Secondary Persona:
 
-The pain points were valued based on major, minor, and pleasure. 
-They were documented as follows:
+![](https://github.com/MichelePiot/ParkingMeter_Interface/blob/master/Secondary%20persona.png)
 
-![](https://github.com/MichelePiot/ParkingMeter_Interface/blob/master/PainPoints.png)
-
-The major pain points were the key factors for the initial redesign. 
+ 
