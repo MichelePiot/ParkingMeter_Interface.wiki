@@ -24,4 +24,14 @@ Secondary Persona:
 
 ![](https://github.com/MichelePiot/ParkingMeter_Interface/blob/master/Secondary%20persona.png)
 
- 
+Key factors were pulled from each persona:
+
+Main
+* 50+ years of age
+* Inexperienced with technology
+* Does not live in the city/infrequent visitor
+
+Secondary
+* City dweller
+* Time sensitive
+* Technology savvy
