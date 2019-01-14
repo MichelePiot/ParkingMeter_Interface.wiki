@@ -4,13 +4,13 @@ A storyboarding exercise was conducted to articulate current personal observatio
 
 Storyboard:
  
-![](https://github.com/MichelePiot/ParkingMeter_Interface/blob/master/Storyboard.pdf)
+![](https://github.com/MichelePiot/ParkingMeter_Interface/blob/master/Storyboard.png)
 
 Direct and indirect observations took place to begin user research, including a "fly on the wall" exercise where users were observed from afar and reactions, specific characteristics, and behaviors were noted. 
 
 Fly on the wall exercise:
 
-![](https://github.com/MichelePiot/ParkingMeter_Interface/blob/master/Fly%20on%20the%20Wall%20Observations.pdf)
+![](https://github.com/MichelePiot/ParkingMeter_Interface/blob/master/Fly%20on%20the%20wall%20observations.png)
 
 Personas were then created based off of observations and an understanding of users' involvement and insight. By observing the users insights, frustrations, goals, and psychological traits were collected. 
 
