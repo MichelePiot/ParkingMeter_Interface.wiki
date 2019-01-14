@@ -12,7 +12,7 @@ Fly on the wall exercise:
 
 ![](https://github.com/MichelePiot/ParkingMeter_Interface/blob/master/Fly%20on%20the%20wall%20observations.png)
 
-Personas were then created based off of observations and an understanding of users' involvement and insight. By observing the users insights, frustrations, goals, and psychological traits were collected. 
+Personas were then created based off of observations and an understanding of users' involvement and insight. By observing the users insights, frustrations, goals, and psychological traits a general understanding of the users was collected. 
 
 Created were fictitious personas developed from realistic and detailed users, these personas were created with some fictitious information to provoke empathy yet contained vivid and specific understandings of their characteristics and behaviors. 
 
